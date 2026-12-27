@@ -1,78 +1,122 @@
-<a href="https://hetvi-gajera.vercel.app/"><img src="assets/header.webp" alt="Hetvi Gajera. BSc Information Technology, India. Front-end, full-stack, UI/UX and AI-powered applications." width="100%"></a>
+<a href="https://hetvi-gajera.vercel.app/"><picture><source media="(max-width: 640px)" srcset="assets/hero-mobile.svg"><img src="assets/hero.svg" width="100%" alt="Hetvi Gajera, creative developer and software engineer. BSc Information Technology, India. Front end, full stack, AI-powered applications, UI/UX and visual design. I build digital products at the intersection of engineering, design and technology. The portrait is drawn with text characters."></picture></a>
 
-I'm a developer who combines engineering, product thinking, and visual design to build useful, polished digital experiences.
-
-**[Portfolio](https://hetvi-gajera.vercel.app/)** &nbsp;·&nbsp; **[LinkedIn](https://www.linkedin.com/in/hetvi-gajera-687953258/)** &nbsp;·&nbsp; **[Behance](https://www.behance.net/hetvigajera2)** &nbsp;·&nbsp; **[Email](mailto:designsbyhetvii@gmail.com)**
+<p align="center"><b><a href="https://hetvi-gajera.vercel.app/">Portfolio</a></b> &nbsp;/&nbsp; <b><a href="https://www.linkedin.com/in/hetvi-gajera-687953258/">LinkedIn</a></b> &nbsp;/&nbsp; <b><a href="https://www.behance.net/hetvigajera2">Behance</a></b> &nbsp;/&nbsp; <b><a href="mailto:designsbyhetvii@gmail.com">Email</a></b></p>
 
 <br>
 
-## Selected work
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-about-dark.svg"><img src="assets/title-about-light.svg" height="38" alt="01 About"></picture></h2>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/hetviigajeraa/SafeSoS"><img src="assets/safesos.webp" alt="SafeSOS command centre" width="100%"></a>
-<h3><a href="https://github.com/hetviigajeraa/SafeSoS">SafeSOS</a></h3>
-Emergency response where agents propose and people decide. An SOS is saved on the phone first, so a dropped connection cannot lose it.<br><br>
-<sub>React · Express · PostGIS · Gemini · <a href="https://safesos.pages.dev/">Live</a></sub>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/hetviigajeraa/campus-bite"><img src="assets/campus-bite.webp" alt="CampusBite home page" width="100%"></a>
-<h3><a href="https://github.com/hetviigajeraa/campus-bite">CampusBite</a></h3>
-Order from class, skip the cafeteria queue. Second place at a college hackathon.<br><br>
-<sub>React · Express · PostgreSQL · Razorpay · <a href="https://upgbite.vercel.app/">Live</a></sub>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/hetviigajeraa/serp-ai"><img src="assets/serp-ai.webp" alt="SERP AI landing page" width="100%"></a>
-<h3><a href="https://github.com/hetviigajeraa/serp-ai">SERP AI</a></h3>
-Seven agents audit a website, show the evidence behind each finding, and check whether the fix worked. A research prototype.<br><br>
-<sub>Python · FastAPI · LangGraph · React</sub>
-</td>
-<td valign="top">
-<a href="https://github.com/hetviigajeraa/designer-diary"><img src="assets/designer-diary.webp" alt="Designer Diary home page" width="100%"></a>
-<h3><a href="https://github.com/hetviigajeraa/designer-diary">Designer Diary</a></h3>
-A fashion store that keeps the WhatsApp conversation and adds what chat is missing: reserved stock and a saved order.<br><br>
-<sub>React · Express · Supabase</sub>
-</td>
-</tr>
-<tr>
-<td valign="top">
-<a href="https://github.com/hetviigajeraa/AI-wedding-planner"><img src="assets/wedding.webp" alt="Heritage and Harmony home page" width="100%"></a>
-<h3><a href="https://github.com/hetviigajeraa/AI-wedding-planner">Heritage &amp; Harmony</a></h3>
-A wedding planner for two cultures at once: rituals, guests, budget and timeline in one place.<br><br>
-<sub>React · Express · MongoDB</sub>
-</td>
-<td valign="top">
-<a href="https://github.com/hetviigajeraa/kandid-photobooth"><img src="assets/kandid.webp" alt="The Kandid Photobooth home page" width="100%"></a>
-<h3><a href="https://github.com/hetviigajeraa/kandid-photobooth">The Kandid Photobooth</a></h3>
-A client website that feels like the prints it sells, with an in-browser strip maker.<br><br>
-<sub>React · TypeScript · GSAP · <a href="https://kandid-photobooth.pages.dev/">Live</a></sub>
-</td>
-</tr>
-</table>
+I write the code and draw the interface. Most of my projects start as a design problem (a queue, a flood report, a chat full of half-placed orders) and end as a full-stack product with a database behind it.
 
-**Also here:** [LumaBooth](https://github.com/hetviigajeraa/lumabooth), an event photobooth with AI portraits · [Smart Crime Analytics Portal](https://github.com/hetviigajeraa/smart-crime-analytics-portal), case management for five roles · [SaralYatra](https://github.com/hetviigajeraa/Saral-Yatra), train booking that explains its suggestions · [Panino](https://github.com/hetviigajeraa/panino), café pre-ordering · [ZKRAZE](https://github.com/hetviigajeraa/zkraze-shopify), a Shopify landing page · [GetzGet](https://github.com/hetviigajeraa/getzget-landing-page), a landing page redesign for a camera accessories store · [Festify](https://github.com/hetviigajeraa/festify), a college festival website in Spring Boot · [Disaster Management System](https://github.com/hetviigajeraa/disaster-management-system), a college Java project · [my portfolio](https://github.com/hetviigajeraa/hetvi-portfolio)
+```text
+$ interests
+
+engineering  front end, full stack
+design       UI/UX, branding, motion
+AI           integrations, agents
+```
 
 <br>
 
-## What I work with
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-arsenal-dark.svg"><img src="assets/title-arsenal-light.svg" height="38" alt="02 Technical arsenal"></picture></h2>
 
-| | |
+<picture><source media="(max-width: 640px)" srcset="assets/arsenal-mobile.svg"><img src="assets/arsenal.svg" width="100%" alt="Languages: JavaScript, TypeScript, Java, Python, SQL, HTML, CSS. Front end: React, Next.js, Vite, Tailwind CSS, GSAP, Motion. Back end: Node.js, Express, FastAPI, Flask, Spring Boot. Databases: PostgreSQL, Supabase, Neon, MongoDB, MySQL. AI: agentic apps, LangGraph, Gemini, computer vision. Tools: Git, GitHub, Vercel, Cloudflare, Antigravity. Design: Figma, Illustrator, Photoshop, Canva."></picture>
+
+<br>
+<br>
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-projects-dark.svg"><img src="assets/title-projects-light.svg" height="38" alt="03 Selected projects"></picture></h2>
+
+<a href="https://github.com/hetviigajeraa/SafeSoS"><picture><source media="(max-width: 640px)" srcset="assets/project-safesos-mobile.webp"><img src="assets/project-safesos.webp" width="100%" alt="01 SafeSOS, emergency response. Command centre with a live map."></picture></a>
+
+**Emergency response where agents propose and people decide.** An SOS is saved on the phone first, so a dropped connection cannot lose it, and nobody is sent until an officer approves.<br>`React` `Express` `PostGIS` `Gemini` &nbsp; [Live site](https://safesos.pages.dev/) / [Code](https://github.com/hetviigajeraa/SafeSoS)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/serp-ai"><picture><source media="(max-width: 640px)" srcset="assets/project-serp-ai-mobile.webp"><img src="assets/project-serp-ai.webp" width="100%" alt="02 SERP AI, agentic SEO audits. Landing page."></picture></a>
+
+**Seven agents audit a website and show the evidence.** Each finding points to the crawled page it came from. After a fix, the site is crawled again to check that it worked. A research prototype.<br>`Python` `FastAPI` `LangGraph` `React` &nbsp; [Code](https://github.com/hetviigajeraa/serp-ai)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/designer-diary"><picture><source media="(max-width: 640px)" srcset="assets/project-designer-diary-mobile.webp"><img src="assets/project-designer-diary.webp" width="100%" alt="03 Designer Diary, a fashion store that works through WhatsApp. Home page."></picture></a>
+
+**A fashion store that keeps the WhatsApp conversation.** Checkout reserves the stock and saves the order first, then opens the chat with the message already written.<br>`React` `TypeScript` `Express` `Supabase` &nbsp; [Code](https://github.com/hetviigajeraa/designer-diary)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/lumabooth"><picture><source media="(max-width: 640px)" srcset="assets/project-lumabooth-mobile.webp"><img src="assets/project-lumabooth.webp" width="100%" alt="04 LumaBooth, an event photobooth with computer vision. Event launcher."></picture></a>
+
+**An event photobooth that runs in the browser.** Pose detection and background removal run on the device. AI portraits go through one interface that can switch between Replicate, OpenAI and Gemini.<br>`TypeScript` `TensorFlow.js` `ONNX` `PostgreSQL` &nbsp; [Code](https://github.com/hetviigajeraa/lumabooth)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/campus-bite"><picture><source media="(max-width: 640px)" srcset="assets/project-campus-bite-mobile.webp"><img src="assets/project-campus-bite.webp" width="100%" alt="05 CampusBite, campus food without the queue. Second place at a college hackathon. Home page."></picture></a>
+
+**Order from class, skip the cafeteria queue.** Second place at a college hackathon. Rush Radar works out how busy the kitchen is from active orders and preparation times.<br>`React` `Express` `PostgreSQL` `Razorpay` &nbsp; [Site](https://upgbite.vercel.app/) (ordering is offline for now) / [Code](https://github.com/hetviigajeraa/campus-bite)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="06 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
+
+**Case management for five roles.** Uploaded evidence gets a SHA-256 fingerprint that can be checked again later, with a chain-of-custody log. An academic project on fictional data.<br>`React` `TypeScript` `Supabase` `Spring Boot` &nbsp; [Code](https://github.com/hetviigajeraa/smart-crime-analytics-portal)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/hetvi-portfolio"><picture><source media="(max-width: 640px)" srcset="assets/project-portfolio-mobile.webp"><img src="assets/project-portfolio.webp" width="100%" alt="07 Portfolio, 26 projects on one thread. Work index."></picture></a>
+
+**My portfolio, held together by one pink line.** 26 projects come from a single content file, with scroll animation that steps back for visitors who prefer less motion.<br>`Next.js` `TypeScript` `GSAP` `Tailwind CSS` &nbsp; [Live site](https://hetvi-gajera.vercel.app/) / [Code](https://github.com/hetviigajeraa/hetvi-portfolio)
+
+<br>
+
+<details>
+<summary><b>$ ls more/</b> &nbsp; eight more projects</summary>
+<br>
+
+| Project | What it is |
 |:--|:--|
-| **Languages** | TypeScript, JavaScript, Python, Java, SQL, HTML, CSS |
-| **Front end** | React, Next.js, Tailwind CSS, GSAP, Motion, Vite |
-| **Back end** | Node.js, Express, FastAPI, Flask, Spring Boot |
-| **Databases** | PostgreSQL, Supabase, MongoDB, MySQL, SQLite |
-| **AI and integrations** | Gemini, LangGraph, Replicate, Razorpay, Shopify Liquid |
-| **Tools** | Git, GitHub, Vitest, pytest, Vercel, Cloudflare |
-| **Design** | Figma, Photoshop, Illustrator, Canva |
+| [The Kandid Photobooth](https://github.com/hetviigajeraa/kandid-photobooth) | A client website with an in-browser photo strip maker. [Live](https://kandid-photobooth.pages.dev/) |
+| [Heritage & Harmony](https://github.com/hetviigajeraa/AI-wedding-planner) | A wedding planner for two cultures at once |
+| [SaralYatra](https://github.com/hetviigajeraa/Saral-Yatra) | Train booking that explains its suggestions |
+| [Panino](https://github.com/hetviigajeraa/panino) | Café pre-ordering |
+| [ZKRAZE](https://github.com/hetviigajeraa/zkraze-shopify) | A Shopify landing page for a semi-permanent tattoo brand |
+| [GetzGet](https://github.com/hetviigajeraa/getzget-landing-page) | A landing page redesign for a camera accessories store |
+| [Festify](https://github.com/hetviigajeraa/festify) | A college festival website in Spring Boot |
+| [Disaster Management System](https://github.com/hetviigajeraa/disaster-management-system) | A college Java project |
 
-<img src="assets/languages.webp" alt="Code by language across 12 public projects: TypeScript 57.6%, JavaScript 26.1%, Python 6.4%, CSS 4.1%, SQL 2.9%, Java 2%, other 0.9%. Measured December 2026." width="100%">
+</details>
 
 <br>
 
-## Away from the editor
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-numbers-dark.svg"><img src="assets/title-numbers-light.svg" height="38" alt="04 In numbers"></picture></h2>
 
-Visual design, branding, motion design and SEO. The design half of my work is on [Behance](https://www.behance.net/hetvigajera2).
+<picture><source media="(max-width: 640px)" srcset="assets/numbers-mobile.svg"><img src="assets/numbers.svg" width="100%" alt="65 contributions in the last year and 17 public repositories on 27 December 2026. Languages: TypeScript 53.3%, JavaScript 24.6%, Python 5.9%, CSS 4.9%, HTML 4.7%, PLpgSQL 2.2%, Other 4.4%"></picture>
+
+<sub>Contributions come from my GitHub calendar. Languages are bytes of code across my public repositories.</sub>
+
+<br>
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-exploring-dark.svg"><img src="assets/title-exploring-light.svg" height="38" alt="05 Exploring now"></picture></h2>
+
+```text
+$ current_focus
+
+* AI-powered product development
+* creative front-end engineering
+* interactive web experiences
+* product design
+```
+
+<br>
+
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-connect-dark.svg"><img src="assets/title-connect-light.svg" height="38" alt="06 Connect"></picture></h2>
+
+- **Portfolio:** [hetvi-gajera.vercel.app](https://hetvi-gajera.vercel.app/)
+- **LinkedIn:** [in/hetvi-gajera](https://www.linkedin.com/in/hetvi-gajera-687953258/)
+- **Behance:** [hetvigajera2](https://www.behance.net/hetvigajera2)
+- **GitHub:** [hetviigajeraa](https://github.com/hetviigajeraa)
+- **Email:** [designsbyhetvii@gmail.com](mailto:designsbyhetvii@gmail.com)
+
+<br>
+
+<img src="assets/signature.svg" width="100%" alt="hetvi, signing off. Engineering, design, AI.">
