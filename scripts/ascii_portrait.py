@@ -35,7 +35,7 @@ GLASSES = [
     [(795, 382), (840, 354), (910, 348), (985, 368), (1050, 400), (1085, 428), (1060, 485), (1030, 550), (990, 598),
      (930, 612), (860, 594), (812, 560), (787, 500), (778, 430), (795, 382)],
 ]
-# Lips, tinted blush so the smile still reads at small sizes.
+# Lips, kept in one light tone so the smile still reads at small sizes.
 LIPS = [(522, 624), (560, 640), (620, 655), (690, 672), (750, 678), (806, 676), (785, 702), (735, 722), (680, 720), (620, 700), (565, 668)]
 
 STYLES = {
@@ -155,9 +155,11 @@ def picture(lines, levels, colours, font_path, background, scale=2):
     return image
 
 
+# One colour per tone, then the glasses, then the lips.
 PALETTES = {
-    "dense": ["#fff5f8", "#ff2d8d", "#f7a8c9"], "minimal": ["#fff5f8", "#ff2d8d", "#f7a8c9"], "terminal": ["#6e3a54", "#c56f97", "#f7a8c9", "#ff2d8d", "#f7a8c9"],
-    "detailed": ["#5a3f4d", "#865a70", "#b0859a", "#d8b5c5", "#f3d9e3", "#fff5f8", "#ff2d8d", "#f7a8c9"],
+    "dense": ["#e9e4d8", "#3c4637", "#bdbfae"], "minimal": ["#f1ecdf", "#3c4637", "#bdbfae"],
+    "terminal": ["#4c5c45", "#7c9070", "#b7c8ab", "#3c4637", "#bdbfae"],
+    "detailed": ["#4d5548", "#6f7866", "#959c89", "#bdbfae", "#dcd9ca", "#f1ecdf", "#3c4637", "#bdbfae"],
 }
 
 if __name__ == "__main__":
@@ -168,6 +170,6 @@ if __name__ == "__main__":
     args.out.mkdir(parents=True, exist_ok=True)
     for name in args.styles:
         lines, levels = convert(args.photo, args.font, **STYLES[name])
-        picture(lines, levels, PALETTES[name], args.font, "#171318").save(args.out / f"{name}.png")
+        picture(lines, levels, PALETTES[name], args.font, "#141513").save(args.out / f"{name}.png")
         (args.out / f"{name}.json").write_text(json.dumps({"lines": lines, "levels": levels, "colours": PALETTES[name]}), "utf-8")
         print(name, len(lines[0]), "x", len(lines))
