@@ -53,7 +53,7 @@ A client website that feels like the prints it sells, with an in-browser strip m
 </tr>
 </table>
 
-**Also here:** [LumaBooth](https://github.com/hetviigajeraa/lumabooth), an event photobooth with AI portraits · [Smart Crime Analytics Portal](https://github.com/hetviigajeraa/smart-crime-analytics-portal), case management for five roles · [SaralYatra](https://github.com/hetviigajeraa/Saral-Yatra), train booking that explains its suggestions · [Panino](https://github.com/hetviigajeraa/panino), café pre-ordering · [ZKRAZE](https://github.com/hetviigajeraa/zkraze-shopify), a Shopify landing page · [my portfolio](https://github.com/hetviigajeraa/hetvi-portfolio)
+**Also here:** [LumaBooth](https://github.com/hetviigajeraa/lumabooth), an event photobooth with AI portraits · [Smart Crime Analytics Portal](https://github.com/hetviigajeraa/smart-crime-analytics-portal), case management for five roles · [SaralYatra](https://github.com/hetviigajeraa/Saral-Yatra), train booking that explains its suggestions · [Panino](https://github.com/hetviigajeraa/panino), café pre-ordering · [ZKRAZE](https://github.com/hetviigajeraa/zkraze-shopify), a Shopify landing page · [GetzGet](https://github.com/hetviigajeraa/getzget-landing-page), a landing page redesign for a camera accessories store · [Festify](https://github.com/hetviigajeraa/festify), a college festival website in Spring Boot · [Disaster Management System](https://github.com/hetviigajeraa/disaster-management-system), a college Java project · [my portfolio](https://github.com/hetviigajeraa/hetvi-portfolio)
 
 <br>
 
