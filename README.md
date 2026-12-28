@@ -59,7 +59,7 @@ AI           integrations, agents
 
 <a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="06 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
 
-**Case management for five roles.** Uploaded evidence gets a SHA-256 fingerprint that can be checked again later, with a chain-of-custody log. An academic project on fictional data.<br>`React` `TypeScript` `Supabase` `Spring Boot` &nbsp; [Code](https://github.com/hetviigajeraa/smart-crime-analytics-portal)
+**Case management for five roles.** Uploaded evidence gets a SHA-256 fingerprint that can be checked again later, with a chain-of-custody log. An academic project on fictional data.<br>`React` `TypeScript` `Supabase` `Spring Boot` &nbsp; [Live demo](https://hetviigajeraa.github.io/smart-crime-analytics-portal/) / [Code](https://github.com/hetviigajeraa/smart-crime-analytics-portal)
 
 <br>
 
@@ -78,7 +78,7 @@ AI           integrations, agents
 | [The Kandid Photobooth](https://github.com/hetviigajeraa/kandid-photobooth) | A client website with an in-browser photo strip maker. [Live](https://kandid-photobooth.pages.dev/) |
 | [Heritage & Harmony](https://github.com/hetviigajeraa/AI-wedding-planner) | A wedding planner for two cultures at once |
 | [SaralYatra](https://github.com/hetviigajeraa/Saral-Yatra) | Train booking that explains its suggestions |
-| [Panino](https://github.com/hetviigajeraa/panino) | Café pre-ordering |
+| [Panino](https://github.com/hetviigajeraa/panino) | Café pre-ordering. [Live demo](https://hetviigajeraa.github.io/panino/) |
 | [ZKRAZE](https://github.com/hetviigajeraa/zkraze-shopify) | A Shopify landing page for a semi-permanent tattoo brand |
 | [GetzGet](https://github.com/hetviigajeraa/getzget-landing-page) | A landing page redesign for a camera accessories store |
 | [Festify](https://github.com/hetviigajeraa/festify) | A college festival website in Spring Boot |
