@@ -75,6 +75,12 @@ AI           integrations, agents
 
 <br>
 
+<a href="https://github.com/hetviigajeraa/fruit-fury"><picture><source media="(max-width: 640px)" srcset="assets/project-fruit-fury-mobile.webp"><img src="assets/project-fruit-fury.webp" width="100%" alt="09 Fruit Fury, a browser game played by slicing fruit with a finger. Screen that says your finger is the blade."></picture></a>
+
+**Slice fruit by swiping a finger in front of your webcam.** Hand tracking runs on the device, and short gaps in tracking are joined so a blurred frame doesn't break a cut. Mouse and touch work too.<br>`TypeScript` `React` `Canvas` `MediaPipe` &nbsp; [Code](https://github.com/hetviigajeraa/fruit-fury)
+
+<br>
+
 <details>
 <summary><b>$ ls more/</b> &nbsp; eight more projects</summary>
 <br>

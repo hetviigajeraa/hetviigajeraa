@@ -153,6 +153,7 @@ const PROJECTS = [
   ['safesos', ['SafeSOS'], 'live', 'emergency response'], ['la-joie', ['La Joie'], 'web design', 'a dessert truck, by scroll'], ['serp-ai', ['SERP AI'], 'research', 'agentic SEO audits'], ['designer-diary', ['Designer', 'Diary'], 'e-commerce', 'fashion, via WhatsApp'],
   ['lumabooth', ['Luma', 'Booth'], 'computer vision', 'event photobooth', 'LumaBooth'], ['campus-bite', ['Campus', 'Bite'], '2nd, hackathon', 'food without the queue', 'CampusBite'],
   ['crime-portal', ['Crime', 'Analytics'], 'academic', 'case management'], ['portfolio', ['Port', 'folio'], 'live', '26 projects, one thread', 'Portfolio'],
+  ['fruit-fury', ['Fruit', 'Fury'], 'browser game', 'slice it with a finger', 'Fruit Fury'],
 ];
 const shot = (id, w, h) => sharp(path.join(shots, fs.readdirSync(shots).find((n) => path.parse(n).name === id))).resize(w, h, { fit: 'cover', position: ['lumabooth', 'crime-portal'].includes(id) ? 'left top' : 'top' }).png().toBuffer();
 for (const [i, [id, words, tag, note, joined]] of PROJECTS.entries()) for (const mobile of [false, true]) {
