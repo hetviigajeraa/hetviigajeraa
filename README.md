@@ -39,21 +39,21 @@ AI           integrations, agents
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/serp-ai"><picture><source media="(max-width: 640px)" srcset="assets/project-serp-ai-mobile.webp"><img src="assets/project-serp-ai.webp" width="100%" alt="03 SERP AI, agentic SEO audits. Landing page."></picture></a>
+<a href="https://github.com/hetviigajeraa/kandid-photobooth"><picture><source media="(max-width: 640px)" srcset="assets/project-kandid-mobile.webp"><img src="assets/project-kandid.webp" width="100%" alt="03 The Kandid Photobooth, a client website for an event photobooth. Home page."></picture></a>
+
+**A photobooth website you can play with.** Visitors make their own photo strip in the browser, then plan a booking in four short steps. Client work.<br>`React` `TypeScript` `GSAP` `Tailwind CSS` &nbsp; [Live site](https://kandid-photobooth.pages.dev/) / [Code](https://github.com/hetviigajeraa/kandid-photobooth)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/serp-ai"><picture><source media="(max-width: 640px)" srcset="assets/project-serp-ai-mobile.webp"><img src="assets/project-serp-ai.webp" width="100%" alt="04 SERP AI, agentic SEO audits. Landing page."></picture></a>
 
 **Seven agents audit a website and show the evidence.** Each finding points to the crawled page it came from. After a fix, the site is crawled again to check that it worked. A research prototype.<br>`Python` `FastAPI` `LangGraph` `React` &nbsp; [Code](https://github.com/hetviigajeraa/serp-ai)
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/designer-diary"><picture><source media="(max-width: 640px)" srcset="assets/project-designer-diary-mobile.webp"><img src="assets/project-designer-diary.webp" width="100%" alt="04 Designer Diary, a fashion store that works through WhatsApp. Home page."></picture></a>
+<a href="https://github.com/hetviigajeraa/designer-diary"><picture><source media="(max-width: 640px)" srcset="assets/project-designer-diary-mobile.webp"><img src="assets/project-designer-diary.webp" width="100%" alt="05 Designer Diary, a fashion store that works through WhatsApp. Home page."></picture></a>
 
 **A fashion store that keeps the WhatsApp conversation.** Checkout reserves the stock and saves the order first, then opens the chat with the message already written.<br>`React` `TypeScript` `Express` `Supabase` &nbsp; [Code](https://github.com/hetviigajeraa/designer-diary)
-
-<br>
-
-<a href="https://github.com/hetviigajeraa/lumabooth"><picture><source media="(max-width: 640px)" srcset="assets/project-lumabooth-mobile.webp"><img src="assets/project-lumabooth.webp" width="100%" alt="05 LumaBooth, an event photobooth with computer vision. Event launcher."></picture></a>
-
-**An event photobooth that runs in the browser.** Pose detection and background removal run on the device. AI portraits go through one interface that can switch between Replicate, OpenAI and Gemini.<br>`TypeScript` `TensorFlow.js` `ONNX` `PostgreSQL` &nbsp; [Code](https://github.com/hetviigajeraa/lumabooth)
 
 <br>
 
@@ -63,9 +63,9 @@ AI           integrations, agents
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="07 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
+<a href="https://github.com/hetviigajeraa/fruit-fury"><picture><source media="(max-width: 640px)" srcset="assets/project-fruit-fury-mobile.webp"><img src="assets/project-fruit-fury.webp" width="100%" alt="07 Fruit Fury, a browser game played by slicing fruit with a finger. Screen that says your finger is the blade."></picture></a>
 
-**Case management for five roles.** Uploaded evidence gets a SHA-256 fingerprint that can be checked again later, with a chain-of-custody log. An academic project on fictional data.<br>`React` `TypeScript` `Supabase` `Spring Boot` &nbsp; [Live demo](https://hetviigajeraa.github.io/smart-crime-analytics-portal/) / [Code](https://github.com/hetviigajeraa/smart-crime-analytics-portal)
+**Slice fruit by swiping a finger in front of your webcam.** Hand tracking runs on the device, and short gaps in tracking are joined so a blurred frame doesn't break a cut. Mouse and touch work too.<br>`TypeScript` `React` `Canvas` `MediaPipe` &nbsp; [Code](https://github.com/hetviigajeraa/fruit-fury)
 
 <br>
 
@@ -75,9 +75,9 @@ AI           integrations, agents
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/fruit-fury"><picture><source media="(max-width: 640px)" srcset="assets/project-fruit-fury-mobile.webp"><img src="assets/project-fruit-fury.webp" width="100%" alt="09 Fruit Fury, a browser game played by slicing fruit with a finger. Screen that says your finger is the blade."></picture></a>
+<a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="09 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
 
-**Slice fruit by swiping a finger in front of your webcam.** Hand tracking runs on the device, and short gaps in tracking are joined so a blurred frame doesn't break a cut. Mouse and touch work too.<br>`TypeScript` `React` `Canvas` `MediaPipe` &nbsp; [Code](https://github.com/hetviigajeraa/fruit-fury)
+**Case management for five roles.** Uploaded evidence gets a SHA-256 fingerprint that can be checked again later, with a chain-of-custody log. An academic project on fictional data.<br>`React` `TypeScript` `Supabase` `Spring Boot` &nbsp; [Live demo](https://hetviigajeraa.github.io/smart-crime-analytics-portal/) / [Code](https://github.com/hetviigajeraa/smart-crime-analytics-portal)
 
 <br>
 
@@ -87,7 +87,7 @@ AI           integrations, agents
 
 | Project | What it is |
 |:--|:--|
-| [The Kandid Photobooth](https://github.com/hetviigajeraa/kandid-photobooth) | A client website with an in-browser photo strip maker. [Live](https://kandid-photobooth.pages.dev/) |
+| [LumaBooth](https://github.com/hetviigajeraa/lumabooth) | An event photobooth that runs in the browser, with on-device computer vision |
 | [Heritage & Harmony](https://github.com/hetviigajeraa/AI-wedding-planner) | A wedding planner for two cultures at once |
 | [SaralYatra](https://github.com/hetviigajeraa/Saral-Yatra) | Train booking that explains its suggestions |
 | [Panino](https://github.com/hetviigajeraa/panino) | Café pre-ordering. [Live demo](https://hetviigajeraa.github.io/panino/) |

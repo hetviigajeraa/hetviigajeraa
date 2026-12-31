@@ -150,12 +150,13 @@ const legend = (x, y, size) => t('mono', 'quiet', x, y, size, C.mist) + MARK.map
 
 // ---------------------------------------------------------------- project cards
 const PROJECTS = [
-  ['safesos', ['SafeSOS'], 'live', 'emergency response'], ['la-joie', ['La Joie'], 'web design', 'a dessert truck, by scroll'], ['serp-ai', ['SERP AI'], 'research', 'agentic SEO audits'], ['designer-diary', ['Designer', 'Diary'], 'e-commerce', 'fashion, via WhatsApp'],
-  ['lumabooth', ['Luma', 'Booth'], 'computer vision', 'event photobooth', 'LumaBooth'], ['campus-bite', ['Campus', 'Bite'], '2nd, hackathon', 'food without the queue', 'CampusBite'],
-  ['crime-portal', ['Crime', 'Analytics'], 'academic', 'case management'], ['portfolio', ['Port', 'folio'], 'live', '26 projects, one thread', 'Portfolio'],
-  ['fruit-fury', ['Fruit', 'Fury'], 'browser game', 'slice it with a finger', 'Fruit Fury'],
+  ['safesos', ['SafeSOS'], 'live', 'emergency response'], ['la-joie', ['La Joie'], 'web design', 'a dessert truck, by scroll'],
+  ['kandid', ['Kandid', 'Photobooth'], 'client, live', 'photo strips in the browser', 'Kandid Photobooth'], ['serp-ai', ['SERP AI'], 'research', 'agentic SEO audits'],
+  ['designer-diary', ['Designer', 'Diary'], 'e-commerce', 'fashion, via WhatsApp'], ['campus-bite', ['Campus', 'Bite'], '2nd, hackathon', 'food without the queue', 'CampusBite'],
+  ['fruit-fury', ['Fruit', 'Fury'], 'browser game', 'slice it with a finger', 'Fruit Fury'], ['portfolio', ['Port', 'folio'], 'live', '26 projects, one thread', 'Portfolio'],
+  ['crime-portal', ['Crime', 'Analytics'], 'academic', 'case management'],
 ];
-const shot = (id, w, h) => sharp(path.join(shots, fs.readdirSync(shots).find((n) => path.parse(n).name === id))).resize(w, h, { fit: 'cover', position: ['lumabooth', 'crime-portal'].includes(id) ? 'left top' : 'top' }).png().toBuffer();
+const shot = (id, w, h) => sharp(path.join(shots, fs.readdirSync(shots).find((n) => path.parse(n).name === id))).resize(w, h, { fit: 'cover', position: id === 'crime-portal' ? 'left top' : 'top' }).png().toBuffer();
 for (const [i, [id, words, tag, note, joined]] of PROJECTS.entries()) for (const mobile of [false, true]) {
   const W = mobile ? 720 : 1280, H = mobile ? 730 : 520, iw = mobile ? 720 : 800, ih = mobile ? 450 : 520;
   const left = !mobile && i % 2 === 1, x0 = mobile ? 34 : left ? iw + 46 : 36, room = mobile ? 650 : 398;
