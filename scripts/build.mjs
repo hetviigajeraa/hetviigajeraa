@@ -150,7 +150,7 @@ const legend = (x, y, size) => t('mono', 'quiet', x, y, size, C.mist) + MARK.map
 
 // ---------------------------------------------------------------- project cards
 const PROJECTS = [
-  ['safesos', ['SafeSOS'], 'live', 'emergency response'], ['serp-ai', ['SERP AI'], 'research', 'agentic SEO audits'], ['designer-diary', ['Designer', 'Diary'], 'e-commerce', 'fashion, via WhatsApp'],
+  ['safesos', ['SafeSOS'], 'live', 'emergency response'], ['la-joie', ['La Joie'], 'web design', 'a dessert truck, by scroll'], ['serp-ai', ['SERP AI'], 'research', 'agentic SEO audits'], ['designer-diary', ['Designer', 'Diary'], 'e-commerce', 'fashion, via WhatsApp'],
   ['lumabooth', ['Luma', 'Booth'], 'computer vision', 'event photobooth', 'LumaBooth'], ['campus-bite', ['Campus', 'Bite'], '2nd, hackathon', 'food without the queue', 'CampusBite'],
   ['crime-portal', ['Crime', 'Analytics'], 'academic', 'case management'], ['portfolio', ['Port', 'folio'], 'live', '26 projects, one thread', 'Portfolio'],
 ];

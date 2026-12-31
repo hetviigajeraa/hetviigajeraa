@@ -33,37 +33,43 @@ AI           integrations, agents
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/serp-ai"><picture><source media="(max-width: 640px)" srcset="assets/project-serp-ai-mobile.webp"><img src="assets/project-serp-ai.webp" width="100%" alt="02 SERP AI, agentic SEO audits. Landing page."></picture></a>
+<a href="https://github.com/hetviigajeraa/la-joie"><picture><source media="(max-width: 640px)" srcset="assets/project-la-joie-mobile.webp"><img src="assets/project-la-joie.webp" width="100%" alt="02 La Joie, a dessert truck website. A chocolate salt bread with its ingredients floating around it."></picture></a>
+
+**A salt bread that gets made as you scroll.** A dessert truck website that turns to night when the truck opens, writes preorders for WhatsApp, and gives the owner a simple page to run the menu.<br>`JavaScript` `GSAP` `Node.js` `Vercel Blob` &nbsp; [Code](https://github.com/hetviigajeraa/la-joie)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/serp-ai"><picture><source media="(max-width: 640px)" srcset="assets/project-serp-ai-mobile.webp"><img src="assets/project-serp-ai.webp" width="100%" alt="03 SERP AI, agentic SEO audits. Landing page."></picture></a>
 
 **Seven agents audit a website and show the evidence.** Each finding points to the crawled page it came from. After a fix, the site is crawled again to check that it worked. A research prototype.<br>`Python` `FastAPI` `LangGraph` `React` &nbsp; [Code](https://github.com/hetviigajeraa/serp-ai)
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/designer-diary"><picture><source media="(max-width: 640px)" srcset="assets/project-designer-diary-mobile.webp"><img src="assets/project-designer-diary.webp" width="100%" alt="03 Designer Diary, a fashion store that works through WhatsApp. Home page."></picture></a>
+<a href="https://github.com/hetviigajeraa/designer-diary"><picture><source media="(max-width: 640px)" srcset="assets/project-designer-diary-mobile.webp"><img src="assets/project-designer-diary.webp" width="100%" alt="04 Designer Diary, a fashion store that works through WhatsApp. Home page."></picture></a>
 
 **A fashion store that keeps the WhatsApp conversation.** Checkout reserves the stock and saves the order first, then opens the chat with the message already written.<br>`React` `TypeScript` `Express` `Supabase` &nbsp; [Code](https://github.com/hetviigajeraa/designer-diary)
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/lumabooth"><picture><source media="(max-width: 640px)" srcset="assets/project-lumabooth-mobile.webp"><img src="assets/project-lumabooth.webp" width="100%" alt="04 LumaBooth, an event photobooth with computer vision. Event launcher."></picture></a>
+<a href="https://github.com/hetviigajeraa/lumabooth"><picture><source media="(max-width: 640px)" srcset="assets/project-lumabooth-mobile.webp"><img src="assets/project-lumabooth.webp" width="100%" alt="05 LumaBooth, an event photobooth with computer vision. Event launcher."></picture></a>
 
 **An event photobooth that runs in the browser.** Pose detection and background removal run on the device. AI portraits go through one interface that can switch between Replicate, OpenAI and Gemini.<br>`TypeScript` `TensorFlow.js` `ONNX` `PostgreSQL` &nbsp; [Code](https://github.com/hetviigajeraa/lumabooth)
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/campus-bite"><picture><source media="(max-width: 640px)" srcset="assets/project-campus-bite-mobile.webp"><img src="assets/project-campus-bite.webp" width="100%" alt="05 CampusBite, campus food without the queue. Second place at a college hackathon. Home page."></picture></a>
+<a href="https://github.com/hetviigajeraa/campus-bite"><picture><source media="(max-width: 640px)" srcset="assets/project-campus-bite-mobile.webp"><img src="assets/project-campus-bite.webp" width="100%" alt="06 CampusBite, campus food without the queue. Second place at a college hackathon. Home page."></picture></a>
 
 **Order from class, skip the cafeteria queue.** Second place at a college hackathon. Rush Radar works out how busy the kitchen is from active orders and preparation times.<br>`React` `Express` `PostgreSQL` `Razorpay` &nbsp; [Site](https://upgbite.vercel.app/) (ordering is offline for now) / [Code](https://github.com/hetviigajeraa/campus-bite)
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="06 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
+<a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="07 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
 
 **Case management for five roles.** Uploaded evidence gets a SHA-256 fingerprint that can be checked again later, with a chain-of-custody log. An academic project on fictional data.<br>`React` `TypeScript` `Supabase` `Spring Boot` &nbsp; [Live demo](https://hetviigajeraa.github.io/smart-crime-analytics-portal/) / [Code](https://github.com/hetviigajeraa/smart-crime-analytics-portal)
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/hetvi-portfolio"><picture><source media="(max-width: 640px)" srcset="assets/project-portfolio-mobile.webp"><img src="assets/project-portfolio.webp" width="100%" alt="07 Portfolio, 26 projects on one thread. Work index."></picture></a>
+<a href="https://github.com/hetviigajeraa/hetvi-portfolio"><picture><source media="(max-width: 640px)" srcset="assets/project-portfolio-mobile.webp"><img src="assets/project-portfolio.webp" width="100%" alt="08 Portfolio, 26 projects on one thread. Work index."></picture></a>
 
 **My portfolio, held together by one pink line.** 26 projects come from a single content file, with scroll animation that steps back for visitors who prefer less motion.<br>`Next.js` `TypeScript` `GSAP` `Tailwind CSS` &nbsp; [Live site](https://hetvi-gajera.vercel.app/) / [Code](https://github.com/hetviigajeraa/hetvi-portfolio)
 
