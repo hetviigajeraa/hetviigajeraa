@@ -102,7 +102,7 @@ AI           integrations, agents
 
 <h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/title-numbers-dark.svg"><img src="assets/title-numbers-light.svg" height="38" alt="04 In numbers"></picture></h2>
 
-<picture><source media="(max-width: 640px)" srcset="assets/numbers-mobile.svg"><img src="assets/numbers.svg" width="100%" alt="65 contributions in the last year and 17 public repositories on 27 December 2026. Languages: TypeScript 53.3%, JavaScript 24.6%, Python 5.9%, CSS 4.9%, HTML 4.7%, PLpgSQL 2.2%, Other 4.4%"></picture>
+<picture><source media="(max-width: 640px)" srcset="assets/numbers-mobile.svg"><img src="assets/numbers.svg" width="100%" alt="110 contributions in the last year and 19 public repositories on 1 January 2027. Languages: TypeScript 51.4%, JavaScript 27.5%, Python 5.3%, CSS 5%, HTML 4.5%, PLpgSQL 2%, Other 4.3%"></picture>
 
 <sub>Contributions come from my GitHub calendar. Languages are bytes of code across my public repositories.</sub>
 
