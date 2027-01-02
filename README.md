@@ -75,7 +75,13 @@ AI           integrations, agents
 
 <br>
 
-<a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="09 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
+<a href="https://github.com/hetviigajeraa/vellard"><picture><source media="(max-width: 640px)" srcset="assets/project-vellard-mobile.webp"><img src="assets/project-vellard.webp" width="100%" alt="09 Vellard, an interactive 3D website for a concept tower in Mumbai. The tower at sunset."></picture></a>
+
+**A tower in Mumbai that only exists in the browser.** Scroll through the building, open any floor, and walk through a furnished home at sunset or in the evening. A concept project, modelled in Blender.<br>`Three.js` `React` `GSAP` `Blender` &nbsp; [Code](https://github.com/hetviigajeraa/vellard)
+
+<br>
+
+<a href="https://github.com/hetviigajeraa/smart-crime-analytics-portal"><picture><source media="(max-width: 640px)" srcset="assets/project-crime-portal-mobile.webp"><img src="assets/project-crime-portal.webp" width="100%" alt="10 Smart Crime Analytics Portal, case management. Hotspot map."></picture></a>
 
 **Case management for five roles.** Uploaded evidence gets a SHA-256 fingerprint that can be checked again later, with a chain-of-custody log. An academic project on fictional data.<br>`React` `TypeScript` `Supabase` `Spring Boot` &nbsp; [Live demo](https://hetviigajeraa.github.io/smart-crime-analytics-portal/) / [Code](https://github.com/hetviigajeraa/smart-crime-analytics-portal)
 
